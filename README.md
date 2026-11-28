@@ -707,6 +707,8 @@ Say these out loud. They make the work stronger, not weaker.
 
 ## Papers to cite
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 - Jin, Y., Jang, E., Lee, Y., Shin, S., & Chung, J.-W. (2022). Shedding New Light on the Language of the Dark Web. NAACL.
 - Al-Nabki, M. W., Fidalgo, E., Alegre, E., & Fernández-Robles, L. (2017/2019). DUTA / DUTA-10K darknet usage text addresses.
 - Jin et al. (2023). DarkBERT: A Language Model for the Dark Side of the Internet. ACL. Related work — you are **not** required to run DarkBERT.
